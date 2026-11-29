@@ -40,8 +40,8 @@ dependencies {
     implementation("com.google.api-client:google-api-client:2.9.2")
     implementation("org.jspecify:jspecify:1.0.1")
 
-    errorprone("com.uber.nullaway:nullaway:0.14.3")
-    errorprone("com.google.errorprone:error_prone_core:2.52.0")
+    errorprone("com.uber.nullaway:nullaway:0.14.4")
+    errorprone("com.google.errorprone:error_prone_core:2.53.0")
 
     testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
     testImplementation("org.springframework.boot:spring-boot-starter-data-jdbc-test")
