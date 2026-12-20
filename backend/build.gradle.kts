@@ -37,7 +37,7 @@ dependencies {
     implementation("org.flywaydb:flyway-database-postgresql")
     runtimeOnly("org.postgresql:postgresql")
     implementation("com.google.guava:guava:33.8.0-jre")
-    implementation("com.google.api-client:google-api-client:2.9.3")
+    implementation("com.google.api-client:google-api-client:2.9.4")
     implementation("org.jspecify:jspecify:1.0.1")
 
     errorprone("com.uber.nullaway:nullaway:0.14.4")
